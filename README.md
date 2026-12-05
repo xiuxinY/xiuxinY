@@ -40,6 +40,7 @@ I build AI-powered systems that connect enterprise software, industrial data, an
 ## Connect
 
 - Personal email: [yuxiuxin@live.com](mailto:yuxiuxin@live.com)
+- LinkedIn: [Cody Yu](https://www.linkedin.com/in/cody-yu-783b7b224/)
 - GitHub: [@xiuxinY](https://github.com/xiuxinY)
 
 ---
