@@ -1,14 +1,49 @@
-- 👋 Hi, I'm @xiuxinY, Process Engineer and Digital Engineer @procter-gamble
+# Hi, I'm Cody (Xiuxin Yu)
 
-- 👀 I'm interested in Industry 4.0, ITOT integration, cloud-edge computing, CI/CD, Containerization, and generative AI.
+**Digital Transformation Manager @ Procter & Gamble | AI Engineering | Data Science | Industrial Digitalization**
 
-- 🌱 I'm currently learning cloud-edge computing, python web development and K8s.
+I build AI-powered systems that connect enterprise software, industrial data, and manufacturing operations. With a master's degree in Chemical Engineering and a background in process engineering, I combine domain expertise, hands-on software development, and technical leadership to turn emerging technologies into practical manufacturing solutions.
 
-- 💞️ I'm looking to collaborate on projects related to industrial cloud-edge deployment, energy efficiency improvement, and industrial applications of generative AI.
+## What I work on
 
-- 📫 How to reach me: Personal contact: yuxiuxin@live.com / Business contact: yu.x.11@pg.com
+- **Enterprise AI & Agentic Systems** — AI agents, tool integration, agent orchestration, knowledge retrieval, and reliable human-in-the-loop workflows.
+- **Industrial AI & Smart Manufacturing** — predictive maintenance, intelligent process monitoring, automated quality workflows, and data-driven production optimization.
+- **Data Engineering & Analytics** — industrial data pipelines, time-series analytics, machine learning, and operational intelligence.
+- **IT/OT Integration & Platform Engineering** — connecting shop-floor systems with enterprise applications through APIs, edge computing, and containerized services.
+- **Digital Transformation Leadership** — translating operational needs into scalable digital products, leading cross-functional teams, and driving technology adoption.
 
-<!---
-xiuxinY/xiuxinY is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Technology stack
+
+| Domain | Technologies |
+| --- | --- |
+| Software engineering | Python, FastAPI, JavaScript, TypeScript, React, REST APIs |
+| AI & machine learning | LLMs, AI Agents, RAG, MCP, MLflow |
+| Data engineering | SQL, Databricks, Apache Spark, Apache Airflow, MySQL, SQL Server |
+| Industrial connectivity | OPC UA, PLC integration, Node-RED, InfluxDB, ThingWorx |
+| Infrastructure & DevOps | Linux, Docker, Nginx, GitHub Actions, CI/CD |
+| Analytics & observability | Grafana, Prometheus, Power BI |
+
+## Currently exploring
+
+- Enterprise-grade agent platforms and durable workflow orchestration
+- Skills, MCP, and secure data and API gateways for AI agents
+- Self-hosted AI infrastructure and knowledge systems
+- AI-assisted software engineering and autonomous development workflows
+- Autonomous manufacturing and evidence-driven quality management
+
+## Beyond the code
+
+- M.Eng. in Chemical Engineering, Tianjin University
+- Based in North Carolina, United States
+- Interested in open-source collaboration at the intersection of AI, software engineering, and manufacturing
+
+## Connect
+
+- Personal email: [yuxiuxin@live.com](mailto:yuxiuxin@live.com)
+- GitHub: [@xiuxinY](https://github.com/xiuxinY)
+
+---
+
+*Building reliable AI and digital systems for the physical world.*
+
+Views and personal projects are my own.
